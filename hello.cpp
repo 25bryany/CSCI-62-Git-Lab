@@ -9,4 +9,5 @@ int main () {
   MyClass a(5);
   cout << a.getX() << endl;
 }
-    
+        
+//Step 7 Comment
